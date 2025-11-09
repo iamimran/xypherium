@@ -1,3 +1,4 @@
+
 /** @type {import('tailwindcss').Config} */
 export default {
   content: [
@@ -7,19 +8,25 @@ export default {
   theme: {
     extend: {
       colors: {
-        "primary": "#007fff",
-        "background-light": "#f5f7f8",
-        "background-dark": "#0f1923",
-        "deep-purple": "#1A103C",
-        "bright-blue": "#00BFFF",
-        "purple-accent": "#8A2BE2",
-        "neon-green": "#39FF14",
-        "gradient-from": "#1A103C",
-        "gradient-to": "#251854",
+        "primary": "#00FFFF", // Electric Blue
+        "background-light": "#f5f7f8", // A light mode placeholder
+        "background-dark": "#1A103C", // Deep Indigo
+        "accent-green": "#39FF14", // Neon Green
+        "accent-violet": "#8A2BE2", // Soft Violet
+        "surface-dark": "#1f144a",
+        "border-dark": "#2e2165",
+        "text-primary": "#FFFFFF",
+        "text-secondary": "#b3a5e9",
       },
       fontFamily: {
         "display": ["Space Grotesk", "sans-serif"],
-        "sans": ["Inter", "sans-serif"],
+        "body": ["Inter", "sans-serif"]
+      },
+      borderRadius: {
+        "DEFAULT": "0.25rem",
+        "lg": "0.5rem",
+        "xl": "0.75rem",
+        "full": "9999px"
       },
     },
   },

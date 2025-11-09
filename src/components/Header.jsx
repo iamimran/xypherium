@@ -1,8 +1,8 @@
 export default function Header() {
   return (
-    <header className="sticky top-0 z-50 flex items-center justify-between whitespace-nowrap border-b border-solid border-b-[#8A2BE2]/20 bg-[#1A103C]/80 px-4 py-3 backdrop-blur-sm sm:px-10 md:px-20 lg:px-40">
-      <div className="flex items-center gap-4 text-white">
-        <div className="size-6 text-[#00BFFF]">
+    <header className="flex items-center justify-between whitespace-nowrap border-b border-solid border-b-border-dark px-4 sm:px-10 py-3">
+      <div className="flex items-center gap-4">
+        <div className="size-6 text-primary">
           <svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
             <path
               clipRule="evenodd"
@@ -12,29 +12,22 @@ export default function Header() {
             ></path>
           </svg>
         </div>
-        <h2 className="font-display text-xl font-bold leading-tight tracking-[-0.015em] text-white">
-          Xypherium
-        </h2>
+        <h2 className="text-text-primary text-xl font-bold font-display tracking-[-0.015em]">Xypherium</h2>
       </div>
-      <nav className="hidden items-center gap-9 lg:flex">
-        <a className="text-sm font-medium leading-normal text-white hover:text-[#00BFFF]" href="#">
-          Services
-        </a>
-        <a className="text-sm font-medium leading-normal text-white hover:text-[#00BFFF]" href="#">
-          Work
-        </a>
-        <a className="text-sm font-medium leading-normal text-white hover:text-[#00BFFF]" href="#">
-          About
-        </a>
-        <a className="text-sm font-medium leading-normal text-white hover:text-[#00BFFF]" href="#">
-          Contact
-        </a>
-      </nav>
-      <div className="flex flex-1 justify-end">
-        <button className="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-[#00BFFF] text-[#1A103C] text-sm font-bold leading-normal tracking-[0.015em] transition-all hover:shadow-[0_0_20px_#00BFFF]">
-          <span className="truncate">Book a Call</span>
+      <div className="hidden md:flex flex-1 justify-end gap-8">
+        <div className="flex items-center gap-9">
+          <a className="text-text-primary text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">Services</a>
+          <a className="text-text-primary text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">Case Studies</a>
+          <a className="text-text-primary text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">About Us</a>
+          <a className="text-text-primary text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">Contact</a>
+        </div>
+        <button className="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-background-dark text-sm font-bold font-display leading-normal tracking-[0.015em] hover:bg-opacity-80 transition-colors">
+          <span className="truncate">Get a Quote</span>
         </button>
       </div>
+      <button className="md:hidden p-2 rounded-md text-text-primary hover:bg-surface-dark transition-colors">
+        <span className="material-symbols-outlined !text-2xl">menu</span>
+      </button>
     </header>
   );
 }
